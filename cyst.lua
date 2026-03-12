@@ -72,8 +72,8 @@ mobs:spawn({
 	interval = 60,
 	active_object_count = 5,
 	chance = 8000, -- 15000
-	min_height = livingnether.MIN_HEIGHT,
-	max_height = livingnether.MAX_HEIGHT,
+	min_height = livingnether.settings.min_height,
+	max_height = livingnether.settings.max_height,
 })
 end
 
